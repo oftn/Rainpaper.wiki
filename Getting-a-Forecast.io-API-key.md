@@ -1,4 +1,4 @@
-Follow this step-by-step process in order to obtain your own Forecast.io API key.
+Follow this step-by-step process in order to obtain a Forecast.io API key.
 
 1. Go to <https://developer.forecast.io/register>.
 2. Fill out the signup form with your email address and a password of your choosing.
