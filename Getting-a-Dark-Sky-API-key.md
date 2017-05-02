@@ -11,7 +11,7 @@ You now have a Dark Sky API key. You can always retrieve your API key again in t
 In order to use this key with Rainpaper, follow the following steps:
 
 1. Open Rainpaper.
-2. Tap on **🔃 Synchronization**.
+2. Tap on **🔃 Weather Sync**.
 3. Tap on **API key**.
 4. Long-press in the API key entry box.
 5. Tap "Paste".
