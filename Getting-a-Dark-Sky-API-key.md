@@ -21,4 +21,4 @@ That's it! You can now use weather synchronization in Rainpaper.
 
 ## Problems signing up?
 
-If you have any problems signing up, go back to <https://darksky.net/dev/account> in order to get your API key again. You can tap on the button that says "Reset API Key" to get a new API key, if problems persist.
+If you have any problems signing up, go back to <https://darksky.net/dev/account> in order to get your API key again. If problems persist, you can tap on the button that says "Reset API Key" to get a new API key.
