@@ -1,3 +1,5 @@
-Rainpaper does not collect any user or device data. Third party websites accessed through Rainpaper may collect your data.
+Rainpaper does not collect any user or device information. Third party websites accessed through Rainpaper may collect your information.
 
-Rainpaper makes requests to reddit.com to retrieve reddit post information. For more information, please see [reddit's privacy policy](https://www.reddit.com/help/privacypolicy/).
+Google Play may collect information that can be used to identify you. For more details, please refer to [Google's privacy policy](https://www.google.com/policies/privacy/).
+
+Rainpaper makes requests to reddit.com to retrieve reddit post information. For more details, please refer to [reddit's privacy policy](https://www.reddit.com/help/privacypolicy/).
