@@ -1,3 +1,5 @@
+# Only use Dark Sky in compliance with the Dark Sky [terms of service](https://darksky.net/dev/docs/terms#tos-api-key)!
+
 Follow this step-by-step process in order to obtain a Dark Sky API key.
 
 1. Go to <https://darksky.net/dev/register>.
