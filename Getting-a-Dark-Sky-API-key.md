@@ -1,4 +1,4 @@
-# Only use Dark Sky in compliance with the Dark Sky [terms of service](https://darksky.net/dev/docs/terms#tos-api-key)!
+# Only use Dark Sky in compliance with the [Dark Sky Terms of Service](https://darksky.net/dev/docs/terms#tos-api-key)!
 
 Follow this step-by-step process in order to obtain a Dark Sky API key.
 
